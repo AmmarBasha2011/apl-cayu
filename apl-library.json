@@ -1,20 +1,20 @@
 {
-  "name": "cayu",
-  "package": "cayu",
-  "version": "1.0.0",
-  "title": "مكتبة cayu — مكتبة cayu للغة APL للغة APL",
-  "description": "مكتبة cayu للغة APL. كلمات عربية للغة APL تلف حزمة cayu.",
-  "entry": "cayu_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cayu"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cayu"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cayu"
+ "name": "cayu",
+ "package": "cayu",
+ "version": "1.0.0",
+ "title": "مكتبة cayu للغة APL",
+ "description": "مكتبة cayu للغة APL. كلمات عربية للغة APL تلف حزمة cayu.",
+ "entry": "cayu_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cayu"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cayu"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cayu"
 }
