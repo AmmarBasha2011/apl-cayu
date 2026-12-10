@@ -3,7 +3,7 @@
  "package": "cayu",
  "version": "1.0.0",
  "title": "مكتبة cayu للغة APL",
- "description": "مكتبة cayu للغة APL. كلمات عربية للغة APL تلف حزمة cayu.",
+ "description": "تشغيل وكلاء طويل الأمد بأسماء عربية: جلسات دائمة تنجو من إعادة التشغيل، وموافقات بشرية.",
  "entry": "cayu_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
